@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="RichterSat Tecnologia LTDA">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#002244">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="RichterSat Tecnologia">
+    <meta name="twitter:card" content="summary">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "RichterSat Tecnologia LTDA",
+      "url": "https://richtersat.com.br/",
+      "telephone": "+55-51-99881-8084",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Guaíba",
+        "addressRegion": "RS",
+        "addressCountry": "BR"
+      },
+      "description": "Soluções em energia solar fotovoltaica, conectividade via satélite, segurança eletrônica e equipamentos de abastecimento e lubrificação."
+    }
+    </script>
+
+    <style>
+        :root {
+            --primary-color: #002244;
+            --secondary-color: #003366;
+            --accent-color: #127535;
+            --bg-color: #f4f6f9;
+            --card-bg: #ffffff;
+            --text-color: #111315;
+            --border-color: #adb5bd;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            position: relative;
+            background-color: #001225;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url('https://raw.githubusercontent.com/LuisEinar/site-richtersat/8276889d8684c82a4049783beb591c9c8e9c928d/capa.jpeg');
+            background-size: cover;
+            background-position: center;
+            color: #ffffff;
+            padding: 3.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.15);
+            z-index: 1;
+        }
+
+        header .logo-container,
+        header h1,
+        header p,
+        header .btn-whatsapp {
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo-container {
+            margin-bottom: 1rem;
+            display: inline-block;
+            background-color: #000000;
+            padding: 8px;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+        }
+
+        .logo-container img {
+            width: 220px;
+            height: 220px;
+            object-fit: contain;
+            display: block;
+            border-radius: 4px;
+        }
+
+        header h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.4rem;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.9);
+        }
+
+        header p {
+            margin: 0;
+            font-size: 1.15rem;
+            text-shadow: 0 1px 4px rgba(0,0,0,0.9);
+            opacity: 0.95;
+        }
+
+        nav {
+            background-color: #001225;
+            padding: 0.5rem 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        nav a, nav button {
+            color: #ffffff;
+            background: none;
+            border: none;
+            font-family: inherit;
+            text-decoration: none;
+            padding: 8px 12px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        nav a:hover, nav button:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            text-decoration: none;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            background-color: var(--accent-color);
+            color: #ffffff;
+            padding: 12px 24px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            font-size: 1rem;
+        }
+
+        .btn-whatsapp:hover { background-color: #0e5c29; }
+
+        .about-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-left: 5px solid var(--primary-color);
+            padding: 2.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            text-align: left;
+        }
+
+        .starlink-box {
+            background: #121212;
+            border: 1px solid #333333;
+            border-left: 5px solid #ffffff;
+            color: #f8f9fa;
+            padding: 2.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            text-align: left;
+        }
+
+        .starlink-box h2, .starlink-box h3 {
+            color: #ffffff;
+            margin-top: 1.8rem;
+        }
+
+        .starlink-box h2:first-of-type { margin-top: 0; }
+
+        .starlink-box p {
+            color: #e0e0e0;
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+
+        .about-box h2, .about-box h3 {
+            color: var(--primary-color);
+            margin-top: 1.8rem;
+        }
+
+        .about-box h2:first-of-type { margin-top: 0; }
+
+        .about-box p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+            color: #1a1d20;
+        }
+
+        .revista-bloco-fotos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0 2rem 0;
+        }
+
+        .revista-bloco-fotos img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 6px;
+            border: 3px solid #ffffff;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .revista-bloco-fotos img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 5px 12px rgba(0,0,0,0.25);
+        }
+
+        .starlink-fotos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .starlink-fotos img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+            border: 3px solid #444;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .starlink-fotos img:hover { transform: scale(1.02); }
+
+        .promocao-conteudo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            align-items: center;
+            margin-top: 1.5rem;
+        }
+
+        .promocao-foto-container, .promocao-video-container { text-align: center; }
+
+        .promocao-foto-container img {
+            width: 100%;
+            max-width: 440px;
+            height: 400px;
+            object-fit: contain;
+            border-radius: 8px;
+            border: 4px solid var(--border-color);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            background-color: #0b131a;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .promocao-video-container video {
+            width: 100%;
+            max-width: 540px;
+            height: 440px;
+            object-fit: contain;
+            border-radius: 8px;
+            border: 4px solid var(--border-color);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            background-color: #0b131a;
+        }
+
+        .promocao-foto-container img:hover { transform: scale(1.01); }
+
+        .setores-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .setor-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--secondary-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .setor-card h3 {
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+
+        .section-header {
+            background-color: var(--secondary-color);
+            color: #ffffff;
+            padding: 0.75rem 1.25rem;
+            border-radius: 6px;
+            margin: 2.5rem 0 1.5rem 0;
+            font-size: 1.3rem;
+        }
+
+        .catalog-section { display: none; }
+        .catalog-section.active { display: block; }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .catalog-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .catalog-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+        }
+
+        .catalog-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+            border-bottom: 1px solid var(--border-color);
+            cursor: pointer;
+        }
+
+        .card-content {
+            padding: 1rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .btn-view {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 8px 14px;
+            background-color: var(--secondary-color);
+            color: white;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-view:hover { background-color: var(--primary-color); }
+
+        #modalZoom {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.92);
+            text-align: center;
+            padding: 20px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #modalZoom.ativo { display: flex; }
+
+        .modal-conteudo-wrapper {
+            position: relative;
+            max-width: 95vw;
+            max-height: 90vh;
+            width: auto;
+            height: auto;
+            display: inline-block;
+        }
+
+        #modalZoom img {
+            max-width: 95vw;
+            max-height: 90vh;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            border-radius: 6px;
+            box-shadow: 0 0 30px rgba(255,255,255,0.25);
+            display: block;
+        }
+
+        .com-marca-dagua::after {
+            content: "@RichterSat | Tecnologia     @RichterSat | Tecnologia     @RichterSat | Tecnologia     @RichterSat | Tecnologia     @RichterSat | Tecnologia     @RichterSat | Tecnologia     @RichterSat | Tecnologia     @RichterSat | Tecnologia     @RichterSat | Tecnologia     @RichterSat | Tecnologia     @RichterSat | Tecnologia     @RichterSat | Tecnologia";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            color: rgba(255, 255, 255, 0.18);
+            font-size: 1.1rem;
+            font-weight: bold;
+            transform: rotate(-25deg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+            word-break: break-all;
+            line-height: 3.5rem;
+            padding: 2rem;
+            z-index: 10001;
+        }
+
+        #modalZoom .fechar-modal {
+            position: fixed;
+            top: 15px;
+            right: 25px;
+            color: #ffffff;
+            font-size: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 10002;
+            background: rgba(0, 0, 0, 0.5);
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1;
+        }
+
+        #modalZoom .fechar-modal:hover {
+            color: #ffc107;
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        .seguranca-container {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .selo-topo {
+            width: 450px;
+            max-width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
+            border-radius: 6px;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .selo-topo:hover { transform: scale(1.02); }
+
+        .destaque-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .destaque-box {
+            background: linear-gradient(135deg, #001e3f, #003366);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .destaque-box h3 {
+            margin-top: 0;
+            font-size: 1.2rem;
+            color: #ffffff;
+        }
+
+        .btn-destaque {
+            display: inline-block;
+            background-color: #ffc107;
+            color: #111315;
+            padding: 10px 18px;
+            border-radius: 30px;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 10px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            border: none;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .btn-destaque:hover { background-color: #e0a800; }
+
+        .contato-form {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            margin-top: 2rem;
+        }
+
+        .form-group { margin-bottom: 1rem; }
+
+        .form-group label {
+            display: block;
+            margin-bottom: .5rem;
+            font-weight: 600;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+        }
+
+        .btn-submit {
+            background: var(--primary-color);
+            color: white;
+            padding: 0.85rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            background-color: #e9ecef;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9rem;
+            color: #343a40;
+        }
+    
+.btn-destaque { display:inline-block; text-decoration:none; }
+</style>
+
+    <script>
+        function alternarSecao(secaoId) {
+            const alvo = document.getElementById(secaoId);
+            if (alvo) {
+                if (alvo.classList.contains('active')) {
+                    alvo.classList.remove('active');
+                } else {
+                    document.querySelectorAll('.catalog-section').forEach(el => {
+                        el.classList.remove('active');
+                    });
+                    alvo.classList.add('active');
+                    alvo.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        }
+
+        function abrirZoom(urlMidia) {
+            const wrapper = document.querySelector('.modal-conteudo-wrapper');
+            if (!wrapper) return;
+            wrapper.innerHTML = '';
+
+            wrapper.classList.add('com-marca-dagua');
+            const imgEl = document.createElement('img');
+            imgEl.src = urlMidia;
+            imgEl.alt = 'Ampliação da Imagem';
+            wrapper.appendChild(imgEl);
+
+            const modal = document.getElementById('modalZoom');
+            if (modal) modal.classList.add('ativo');
+        }
+
+        function fecharZoom() {
+            const modal = document.getElementById('modalZoom');
+            if (modal) modal.classList.remove('ativo');
+
+            const wrapper = document.querySelector('.modal-conteudo-wrapper');
+            if (wrapper) {
+                wrapper.innerHTML = '';
+                wrapper.classList.remove('com-marca-dagua');
+            }
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('modalZoom');
+            if (event.target === modal) {
+                fecharZoom();
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            const solarGrid = document.getElementById("solarGrid");
+            if (solarGrid) {
+                let solarHTML = "";
+                for(let i = 1; i <= 26; i++) {
+                    let numStr = i < 10 ? '0' + i : i;
+                    let fileName = `solar${numStr}.jpeg`;
+                    solarHTML += `
+                        <div class="catalog-card">
+                            <img src="${fileName}" alt="Sistema Solar ${i}" width="260" height="220" loading="lazy" onclick="abrirZoom('${fileName}')" onerror="this.onerror=null; this.src='solar${numStr}.JPG';">
+                            <div class="card-content">
+                                <button class="btn-view" onclick="abrirZoom('${fileName}')">🔍 Ampliar Imagem</button>
+                            </div>
+                        </div>
+                    `;
+                }
+                solarGrid.innerHTML = solarHTML;
+            }
+
+            const cftvGrid = document.getElementById("cftvGrid");
+            if (cftvGrid) {
+                let cftvHTML = "";
+                for(let i = 1; i <= 10; i++) {
+                    let numStr = i < 10 ? '0' + i : i;
+                    let fileName = `cftv${numStr}.jpeg`;
+                    cftvHTML += `
+                        <div class="catalog-card">
+                            <img src="${fileName}" alt="Câmera Segurança Intelbras ${i}" width="260" height="220" loading="lazy" onclick="abrirZoom('${fileName}')" onerror="this.onerror=null; this.src='cftv${numStr}.JPG';">
+                            <div class="card-content">
+                                <button class="btn-view" onclick="abrirZoom('${fileName}')">🔍 Ampliar Imagem</button>
+                            </div>
+                        </div>
+                    `;
+                }
+                cftvGrid.innerHTML = cftvHTML;
+            }
+
+            const viborGrid = document.getElementById("viborGrid");
+            if (viborGrid) {
+                let outputVilubri = "";
+                for(let i = 3; i <= 80; i++) {
+                    let numStr = i < 10 ? '0' + i : i;
+                    let fileName = `catalogo${numStr}.jpg`;
+                    outputVilubri += `
+                        <div class="catalog-card">
+                            <img src="${fileName}" alt="Revenda Vilubri Página ${numStr}" width="260" height="220" loading="lazy" onclick="abrirZoom('${fileName}')">
+                            <div class="card-content">
+                                <p style="font-weight: 600; color: var(--primary-color); margin-bottom: 5px;">Página ${numStr}</p>
+                                <button class="btn-view" onclick="abrirZoom('${fileName}')">🔍 Ampliar Imagem</button>
+                            </div>
+                        </div>
+                    `;
+                }
+                viborGrid.innerHTML = outputVilubri;
+            }
+
+            const videoAbastecedora = document.getElementById("videoAbastecedora");
+            if (videoAbastecedora) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            videoAbastecedora.muted = false;
+                            videoAbastecedora.play().catch(error => {
+                                console.log("Autoplay com som restrito pelo navegador:", error);
+                            });
+                        } else {
+                            videoAbastecedora.pause();
+                        }
+                    });
+                }, { threshold: 0.5 });
+
+                observer.observe(videoAbastecedora);
+            }
+        });
+    </script>
+
+<title>Starlink em Guaíba/RS | RichterSat Tecnologia</title>
+<meta name="description" content="Revenda Starlink em Guaíba/RS. Internet via satélite para residências, empresas, veículos e operações móveis. Consulte planos e instalação.">
+<link rel="canonical" href="https://richtersat.com.br/starlink.html">
+<meta property="og:title" content="Starlink em Guaíba/RS | RichterSat Tecnologia">
+<meta property="og:description" content="Revenda Starlink em Guaíba/RS. Internet via satélite para residências, empresas, veículos e operações móveis. Consulte planos e instalação.">
+<meta property="og:url" content="https://richtersat.com.br/starlink.html">
+</head>
+<body>
+<div id="modalZoom">
+        <span class="fechar-modal" onclick="fecharZoom()">&times;</span>
+        <div class="modal-conteudo-wrapper"></div>
+    </div>
+<header>
+        <div class="logo-container">
+            <img src="logotipo melhorado.jpg" alt="Logotipo RichterSat Tecnologia LTDA" width="220" height="220" fetchpriority="high" onerror="this.onerror=null; this.src='logotipo melhorado.JPG';">
+        </div>
+        <h1>RichterSat Tecnologia LTDA</h1>
+        <p>Revenda Autorizada Intelbras, Starlink e Vilubri em Guaíba/RS</p>
+        <a href="https://wa.me/5551998818084" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+            💬 Falar no WhatsApp: (51) 99881-8084
+        </a>
+    </header>
+<nav aria-label="Menu Principal">
+<a href="index.html">📖 Apresentação</a><a href="starlink.html">🛰 Revenda Starlink</a><a href="energia-solar.html">☀️ Energia Solar</a><a href="intelbras.html">📷 Revenda Intelbras</a><a href="vilubri.html">📦 Revenda Vilubri</a><a href="index.html#promocoes">🔥 Promoções</a><a href="index.html#setores">Setores & Contato</a><a href="index.html#orcamento">Orçamento</a>
+</nav>
+<main>
+<section id="starlink" class="catalog-section active">
+            <div class="starlink-box">
+                <h2>Revenda Autorizada Starlink | Internet via Satélite e Link de Redundância</h2>
+                <p>Como <strong>Revenda Autorizada Starlink</strong> em Guaíba e região, fornecemos antenas, kits e planos de alta performance para internet via satélite de baixa latência. Nossas soluções atendem com excelência <strong>residências, comércios, indústrias, caminhões, trailers, aviões e barcos</strong>. Além disso, atuamos fortemente com <strong>links de redundância corporativa</strong> para garantir que sua operação nunca fique offline.</p>
+                <p>Atendemos locais remotos, canteiros de obras e operações móveis ou fixas que exigem estabilidade de conexão IP total.</p>
+
+                <div class="starlink-fotos">
+                    <img src="starlink01.jpeg" alt="Kit Starlink Revenda 01" width="300" height="200" loading="lazy" onclick="abrirZoom('starlink01.jpeg')" onerror="this.onerror=null; this.src='starlink01.JPG';">
+                    <img src="starlink02.jpeg" alt="Kit Starlink Revenda 02" width="300" height="200" loading="lazy" onclick="abrirZoom('starlink02.jpeg')" onerror="this.onerror=null; this.src='starlink02.JPG';">
+                    <img src="starlink03.jpeg" alt="Kit Starlink Revenda 03" width="300" height="200" loading="lazy" onclick="abrirZoom('starlink03.jpeg')" onerror="this.onerror=null; this.src='starlink03.JPG';">
+                </div>
+
+                <p>Entre em contato com nossa equipe comercial para cotação de planos residenciais, empresariais e móveis.</p>
+            </div>
+        </section>
+</main>
+<footer>
+        <p>&copy; 2026 RichterSat Tecnologia LTDA (CNPJ: 36.549.300/0001-71) — Guaíba / RS — Revenda Autorizada Intelbras, Starlink e Vilubri.</p>
+    </footer>
+</body>
+</html>
