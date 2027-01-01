@@ -1,4 +1,4 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
 
-Sitemap: https://luiseinar.github.io/site-richtersat/sitemap.xml
+Sitemap: https://richtersat.com.br/sitemap.xml
